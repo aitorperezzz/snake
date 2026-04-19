@@ -1,0 +1,16 @@
+{
+  "name": "snake",
+  "version": "1.0.0",
+  "description": "Snake minigame",
+  "license": "ISC",
+  "author": "Aitor Perez",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node server/app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "p5": "^2.2.3"
+  }
+}
